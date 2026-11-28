@@ -1,0 +1,14 @@
+D:\5094a1-MM\UniversityEventsApp\bin\Debug\net9.0\UniversityEventsApp.exe
+D:\5094a1-MM\UniversityEventsApp\bin\Debug\net9.0\UniversityEventsApp.deps.json
+D:\5094a1-MM\UniversityEventsApp\bin\Debug\net9.0\UniversityEventsApp.runtimeconfig.json
+D:\5094a1-MM\UniversityEventsApp\bin\Debug\net9.0\UniversityEventsApp.dll
+D:\5094a1-MM\UniversityEventsApp\bin\Debug\net9.0\UniversityEventsApp.pdb
+D:\5094a1-MM\UniversityEventsApp\obj\Debug\net9.0\UniversityEventsApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\5094a1-MM\UniversityEventsApp\obj\Debug\net9.0\UniversityEventsApp.AssemblyInfoInputs.cache
+D:\5094a1-MM\UniversityEventsApp\obj\Debug\net9.0\UniversityEventsApp.AssemblyInfo.cs
+D:\5094a1-MM\UniversityEventsApp\obj\Debug\net9.0\UniversityEventsApp.csproj.CoreCompileInputs.cache
+D:\5094a1-MM\UniversityEventsApp\obj\Debug\net9.0\UniversityEventsApp.dll
+D:\5094a1-MM\UniversityEventsApp\obj\Debug\net9.0\refint\UniversityEventsApp.dll
+D:\5094a1-MM\UniversityEventsApp\obj\Debug\net9.0\UniversityEventsApp.pdb
+D:\5094a1-MM\UniversityEventsApp\obj\Debug\net9.0\UniversityEventsApp.genruntimeconfig.cache
+D:\5094a1-MM\UniversityEventsApp\obj\Debug\net9.0\ref\UniversityEventsApp.dll

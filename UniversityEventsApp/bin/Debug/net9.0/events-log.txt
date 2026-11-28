@@ -1,0 +1,9 @@
+2026-11-28 09:39 | List Events | Success
+2026-11-28 09:40 | Add Event | Error: Tarix formatı yanlışdır (Məs: 2026-12-15 14:00).
+2026-11-28 09:40 | List Events | Success
+2026-11-28 09:41 | Add Event | Success
+2026-11-28 09:41 | List Events | Success
+2026-11-28 09:51 | Add Event | Success
+2026-11-28 09:55 | Add Event | Error: Tarix formatı yanlışdır (Məs: 2026-12-15 14:00).
+2026-11-28 09:58 | List Events | Success
+2026-11-28 10:00 | Add Event | Error: Tarix formatı yanlışdır (Məs: 2026-12-15 14:00).
